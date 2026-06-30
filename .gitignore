@@ -22,7 +22,6 @@ obj/
 *.nupkg
 *.snupkg
 .nuget/
-packages/
 nuget.dgspec.json
 project.nuget.cache
 *.nuget.props
