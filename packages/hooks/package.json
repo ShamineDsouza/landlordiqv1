@@ -1,0 +1,6 @@
+{
+  "name": "@landlordiq/hooks",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Shared React hooks"
+}

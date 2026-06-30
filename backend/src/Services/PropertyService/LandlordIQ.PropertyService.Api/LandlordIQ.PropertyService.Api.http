@@ -1,0 +1,6 @@
+@LandlordIQ.PropertyService.Api_HostAddress = http://localhost:5197
+
+GET {{LandlordIQ.PropertyService.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

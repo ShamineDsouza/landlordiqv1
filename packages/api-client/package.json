@@ -1,0 +1,6 @@
+{
+  "name": "@landlordiq/api-client",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Typed API client for LandlordIQ backend"
+}

@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Gateway/">
+    <Project Path="src/Gateway/LandlordIQ.Gateway/LandlordIQ.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/PropertyService/">
+    <Project Path="src/Services/PropertyService/LandlordIQ.PropertyService.Api/LandlordIQ.PropertyService.Api.csproj" />
+    <Project Path="src/Services/PropertyService/LandlordIQ.PropertyService.Application/LandlordIQ.PropertyService.Application.csproj" />
+    <Project Path="src/Services/PropertyService/LandlordIQ.PropertyService.Domain/LandlordIQ.PropertyService.Domain.csproj" />
+    <Project Path="src/Services/PropertyService/LandlordIQ.PropertyService.Infrastructure/LandlordIQ.PropertyService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/LandlordIQ.Contracts/LandlordIQ.Contracts.csproj" />
+    <Project Path="src/Shared/LandlordIQ.SharedKernel/LandlordIQ.SharedKernel.csproj" />
+  </Folder>
+</Solution>

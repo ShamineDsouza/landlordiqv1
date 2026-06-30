@@ -1,0 +1,6 @@
+{
+  "name": "@landlordiq/web",
+  "version": "0.0.1",
+  "private": true,
+  "description": "LandlordIQ web application"
+}

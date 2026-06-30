@@ -1,0 +1,6 @@
+{
+  "name": "@landlordiq/types",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Shared TypeScript types and interfaces"
+}
